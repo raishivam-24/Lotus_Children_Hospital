@@ -15,21 +15,6 @@ const lotusChildrenHospitalData = {
 
   doctors: [
     {
-      name: "Dr. Manoj Chandrakar",
-      nameHindi: "डॉ. मनोज चंद्राकर",
-      qualifications: [
-        "MBBS, MD Neonatal and Child Specialist",
-        "MD Paediatrics (Ahmedabad)",
-        "Fellowship in Ped. ICU (Wadia Mumbai)",
-        "Critical Care Specialist (Wadia Mumbai)",
-        "PGPN (USA), 2D ECHO Trained",
-        "Ex-Consultant, Apollo Hospital, Bilaspur",
-      ],
-      specialization:
-        "Child & Critical Care Specialist (शिशु रोग एवं बाल्य रोग क्रिटिकल केयर विशेषज्ञ)",
-      regNo: "CGMC-10979/2021",
-    },
-    {
       name: "Dr. Anish Akbani",
       nameHindi: "डॉ. अनीस आकबानी",
       qualifications: [
@@ -50,10 +35,27 @@ const lotusChildrenHospitalData = {
         "Ex-Assistant Professor, CIMS",
         "Ex-Consultant, Apollo Hospital, Bilaspur",
         "PGPN (Boston)",
+        "Consultant, Elite Medicity Hospital, Bilaspur",
       ],
       specialization:
         "Newborn & Child Disease Specialist (नवजात शिशु रोग एवं बाल्य रोग विशेषज्ञ)",
       regNo: "CGMC-5397/2014",
+    },
+    {
+      name: "Dr. Manoj Chandrakar",
+      nameHindi: "डॉ. मनोज चंद्राकर",
+      qualifications: [
+        "MBBS, MD Neonatal and Child Specialist",
+        "MD Paediatrics (Ahmedabad)",
+        "Fellowship in Ped. ICU (Wadia Mumbai)",
+        "Critical Care Specialist (Wadia Mumbai)",
+        "PGPN (USA), 2D ECHO Trained",
+        "Ex-Consultant, Apollo Hospital, Bilaspur",
+      ],
+      specialization:
+        "Child & Critical Care Specialist (शिशु रोग एवं बाल्य रोग क्रिटिकल केयर विशेषज्ञ)",
+      regNo: "CGMC-10979/2021",
+      timing: "9:00 AM – 10:00 AM & 3:00 PM – 5:00 PM",
     },
   ],
 

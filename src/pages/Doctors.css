@@ -205,7 +205,21 @@
 }
 
 .lch-doc__meta {
-  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 14px 0 20px;
+}
+
+.lch-doc__consulting,
+.lch-doc__timing {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.lch-doc__timing {
+  color: var(--secondary-dark);
+  font-weight: 600;
 }
 
 .lch-doc__reg {

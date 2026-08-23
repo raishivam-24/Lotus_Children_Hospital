@@ -70,6 +70,16 @@ export default function Doctors() {
                 <span className="lch-doc__reg">
                   Registration No. {doc.regNo}
                 </span>
+                {doc.consultingAt && (
+                  <span className="lch-doc__consulting">
+                    📍 Consultant at {doc.consultingAt}
+                  </span>
+                )}
+                {doc.timing && (
+                  <span className="lch-doc__timing">
+                    🕘 {doc.timing}
+                  </span>
+                )}
               </div>
 
               <NavLink

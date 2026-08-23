@@ -586,6 +586,19 @@
   width: 100%;
 }
 
+.lch-doctor-card__consulting,
+.lch-doctor-card__timing {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.lch-doctor-card__timing {
+  color: var(--secondary-dark);
+  font-weight: 600;
+}
+
 /* ---------- CTA ---------- */
 .lch-cta {
   max-width: 880px;

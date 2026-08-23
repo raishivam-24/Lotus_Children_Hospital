@@ -215,6 +215,14 @@ export default function HomePage() {
                   <li key={q}>{q}</li>
                 ))}
               </ul>
+              {doc.consultingAt && (
+                <p className="lch-doctor-card__consulting">
+                  📍 Consultant at {doc.consultingAt}
+                </p>
+              )}
+              {doc.timing && (
+                <p className="lch-doctor-card__timing">🕘 {doc.timing}</p>
+              )}
               <span className="lch-doctor-card__reg">Reg. No. {doc.regNo}</span>
             </div>
           ))}
