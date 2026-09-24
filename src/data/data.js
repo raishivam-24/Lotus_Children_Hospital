@@ -15,7 +15,7 @@ const lotusChildrenHospitalData = {
 
   doctors: [
     {
-      name: "Dr. Anish Akbani",
+      name: "Dr. Anis Akbani",
       nameHindi: "डॉ. अनीस आकबानी",
       qualifications: [
         "DCH, DNB (Paediatrics)",
