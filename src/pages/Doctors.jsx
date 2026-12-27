@@ -6,9 +6,9 @@ import "./HomePage.css";
 import "./Doctors.css";
 
 // Import doctor images
-import doctor1 from "/doctors/manoj sir.png";
-import doctor2 from "/doctors/anish sir.png"
-import doctor3 from "/doctors/alok sir.png"
+import doctor1 from "/doctors/manoj-chandrakar.png";
+import doctor2 from "/doctors/anis-akbani.png"
+import doctor3 from "/doctors/alok-kashyap.png"
 
 
 // Map images to doctors

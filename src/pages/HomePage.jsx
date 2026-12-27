@@ -44,9 +44,10 @@ const HIGHLIGHT_FACILITIES = [
 // falls back to the initials avatar below, so this is safe to leave
 // partially filled in.
 const DOCTOR_PHOTOS = {
-  "Dr. Manoj Chandrakar": "/doctors/manoj sir.png",
-  "Dr. Anish Akbani": "/doctors/dr.anis-akbani.png",
-  "Dr. Alok Kashyap": "/doctors/alok sir.png",
+  "Dr. Manoj Chandrakar": "/doctors/manoj-chandrakar.png",
+  "Dr. Anis Akbani": "/doctors/anis-akbani.png",
+  "Dr. Alok Kashyap": "/doctors/alok-kashyap.png",
+
 };
 
 function DoctorAvatar({ name }) {
