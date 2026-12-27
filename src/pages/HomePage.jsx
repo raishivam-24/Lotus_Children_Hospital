@@ -45,7 +45,7 @@ const HIGHLIGHT_FACILITIES = [
 // partially filled in.
 const DOCTOR_PHOTOS = {
   "Dr. Manoj Chandrakar": "/doctors/manoj sir.png",
-  "Dr. Anish Akbani": "/doctors/anish sir.png",
+  "Dr. Anish Akbani": "/doctors/dr.anis-akbani.png",
   "Dr. Alok Kashyap": "/doctors/alok sir.png",
 };
 
